@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1500&color=3FB950&center=true&vCenter=true&width=380&height=60&lines=Hello+World+%3A%5D;Aya+Abdallah;DevOps+and+Cloud+Engineer" alt="typing" align="middle" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1500&color=3FB950&center=true&vCenter=true&width=380&height=60&lines=Hello+World+%3A%5D;I'm Aya+Abdallah;DevOps+and+Cloud+Engineer" alt="typing" align="middle" />
   <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3U2NDY0dWhvdmk1Nm5oZ2Jkbm05bXJ6NmZtam5uaGQzODltNDI4ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PfhMsDmb7tHd6/giphy.gif" width="90" alt="Baymax" align="middle" />
 </p>
 
