@@ -1,47 +1,132 @@
+
 <h1 align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&random=false&width=530&lines=Hello%F0%9F%91%8B%2C+I+'m+Aya+Abdallah;A+Mechatronics+Robotics+Software+Engineer%F0%9F%A4%96)](https://git.io/typing-svg)
-
-</h1>   
+  AYA ABDALLAH
+</h1>
 
 <h3 align="center">
-  <img alt="robot waving" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3U2NDY0dWhvdmk1Nm5oZ2Jkbm05bXJ6NmZtam5uaGQzODltNDI4ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PfhMsDmb7tHd6/giphy.gif" width="600"/>
+  SOFTWARE ENGINEER | CLOUD • DEVOPS • AI
 </h3>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Cloud-Native+Applications;Automating+Infrastructure+with+Terraform;Exploring+AI+%26+LLM+Engineering;Turning+Ideas+into+Working+Solutions" alt="Typing SVG" />
+</p>
 
-### 📫 Connect with me
+<h3 align="center">
+  <img
+    alt="Baymax animated"
+    src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExa3U2NDY0dWhvdmk1Nm5oZ2Jkbm05bXJ6NmZtam5uaGQzODltNDI4ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PfhMsDmb7tHd6/giphy.gif"
+    width="600"
+  />
+</h3>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/aya-abdallah1010/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Aya LinkedIn" height="30" width="40" />
+---
+
+## 👩‍💻 ABOUT ME
+
+I'm a Software Engineer pursuing an MSc in Software Development based on AI at Queen's University.
+
+I enjoy building software that combines **Cloud Engineering, DevOps, and AI**. My work focuses on designing cloud infrastructure, automating deployment workflows, and developing AI-powered applications.
+
+**My technical focus:**
+
+- ☁️ **Cloud & Infrastructure:** AWS, Terraform, Infrastructure as Code.
+- ⚙️ **DevOps & Automation:** CI/CD, Docker, Kubernetes, GitOps, Argo CD.
+- 📊 **Monitoring & MLOps:** Prometheus, Grafana, OpenTelemetry, MLflow.
+- 🤖 **AI & Generative AI:** RAG, LLMs, LangChain, LangGraph, QLoRA.
+- 💻 **Programming:** Python, Bash, JavaScript, Java.
+
+I enjoy learning by building, experimenting with new technologies, and turning technical ideas into practical solutions.
+
+---
+
+## 🛠️ TECH STACK
+
+### Cloud & Infrastructure
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,terraform" />
+</p>
+
+### DevOps & Automation
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,github,git,linux,bash" />
+</p>
+
+### Programming & Development
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,nodejs,fastapi" />
+</p>
+
+### AI & Data
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
+</p>
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+### ☁️ DevOps & MLOps Infrastructure Pipeline
+[GitHub Repository](https://github.com/Aia-Abdallah/DevOps-and-MlOps-Pipeline)
+
+- Containerized DevOps infrastructure using Docker Compose.
+- Automated CI/CD workflows using Gitea Actions.
+- Implemented Kubernetes deployments with Argo CD.
+- Integrated Prometheus, Grafana, and OpenTelemetry.
+
+### 🤖 NBE AI Search – Bilingual RAG System
+
+- Developed an on-premises Arabic-English banking RAG system.
+- Implemented hybrid retrieval using BGE-M3, BM25, and reranking.
+- Achieved 79.05% Top-1 retrieval accuracy.
+
+### 🚗 Parking Mall – ANPR System
+[GitHub Repository](https://github.com/Aia-Abdallah/Parking-Mall-Project)
+
+- Developed an Automatic Number Plate Recognition system.
+- Built backend services using Python and FastAPI.
+- Integrated React, SQLite, and Docker.
+
+### ⚙️ Embedded Firmware Systems
+[GitHub Repository](https://github.com/Aia-Abdallah/Fan_controller_System_ATMega32)
+
+- Developed Embedded C applications for ATmega32.
+- Implemented microcontroller-based control systems.
+
+---
+
+## 🎓 EDUCATION
+
+**Queen's University**  
+MSc in Software Development based on AI
+
+**Egyptian Russian University**  
+B.Eng. in Mechatronics and Robotics Engineering
+
+---
+
+## 📜 CERTIFICATIONS
+
+- [Terraform for the Absolute Beginner with Hands-on Labs](https://www.coursera.org/account/accomplishments/verify/HMFF9IHMIKIA) – KodeKloud
+- [AI Foundations: How Artificial Intelligence Works](https://www.coursera.org/account/accomplishments/verify/XJ6GBL7DQXKW) – IBM
+- [Databases and SQL for Data Science with Python](https://www.coursera.org/account/accomplishments/verify/YN6Y126HFL42) – IBM
+- [Fundamentals of Deep Learning](https://learn.nvidia.com/certificates?id=ued5b2SaQl2zbz3EptCC2A) – NVIDIA Deep Learning Institute
+
+---
+
+## 📫 CONNECT WITH ME
+
+<p align="center">
+  <a href="https://aia-abdallah.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/aya-abdallah1010">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:ayaabdallaha1010@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
----
-
-### 🛠️ Skills & Tools
-
-<p align="left">
-  <a href="https://www.arduino.cc/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a>
-  <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/> </a>
-  <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/> </a>
-  <a href="https://opencv.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="OpenCV" width="40" height="40"/> </a>
-  <a href="https://www.mathworks.com/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="MATLAB" width="40" height="40"/> </a>
-  <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/> </a>
-  <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/> </a>
-  <a href="https://www.ros.org/" target="_blank"> <img src="https://img.shields.io/badge/ros-%230A0FF9.svg?style=for-the-badge&logo=ros&logoColor=white" alt="ROS" /> </a>
+<p align="center">
+  <i>Building, learning, and automating — one project at a time.</i>
 </p>
-
----
-
-### 🚀 Projects
--  [Autonoumus vehical level 3](#)
--  [DuoSense_RAG ](#)
--  [Machine MOdel to prediction Accident ](#)
--  [Face Recognition Using MATLAB](#)
-- [Autonomous Line Follower Robot](#)
--  [Object Detection with OpenCV + Python](#)
-
-
-
